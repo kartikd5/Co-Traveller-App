@@ -79,3 +79,5 @@ android/app/.cxx/
 # =========================
 *.swp
 *.lock
+
+vendor/bundle/
